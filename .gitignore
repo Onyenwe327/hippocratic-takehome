@@ -1,0 +1,7 @@
+venv/
+.env
+__MACOSX/
+__pycache__/
+*.pyc
+*.pyo
+.claude/
